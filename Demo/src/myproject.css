@@ -1,0 +1,63 @@
+#whole{
+    height: 100vh;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(brown,rgb(229, 214, 127));
+}
+
+/* Monitor */
+#monitor{
+    height:150px;
+    width:600px;
+    border:7px double black;
+    background-color: lightslategray;
+    font-size: 20px;
+    color:black;
+    padding:10px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    resize: none;
+}
+
+/* Keyboard */
+#keyboard{
+    width:650px;
+    border-radius: 10px;
+    background-color: gray;
+    padding: 15px;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Buttons */
+button{
+    font-size: 16px;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    border: none;
+    background-color: lightgray;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(164, 158, 141);
+}
+
+/* Special buttons */
+button:nth-last-child(1){ /* Enter */
+    background-color: lightblue;
+}
+
+button:nth-last-child(2){ /* Backspace */
+    background-color: lightcoral;
+    color: white;
+}
+
+button:nth-last-child(3){ /* Space */
+    background-color: lightgreen;
+    width: 120px;
+}
